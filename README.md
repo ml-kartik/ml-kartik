@@ -58,9 +58,9 @@ kartik@github
 Dev Env    : Python + Jupyter
 Languages  : Python, SQL
 Libraries  : NumPy, Pandas, Matplotlib, Seaborn
-ML Stack   : Python, NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch
-Interests  : Machine Learning, Deep Learning, AI
-     Goal  : ML Engineer 🚀
+ML Stack   : Python, NumPy, Pandas, Scikit-learn, PyTorch
+Interests  : Machine Learning, Deep Learning, Gen AI
+     Goal  : AI Engineer 🚀
 ```
 
 ### Some ML Stack I work with:
