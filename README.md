@@ -64,7 +64,7 @@ Interests  : Machine Learning, Deep Learning, Gen AI
 ```
 
 ### Some ML Stack I work with:
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,opencv" />
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,opencv](https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,nodejs,expressjs,mongodb,fastapi,react,redis,docker" />
 <br>
 
 <!--
