@@ -54,12 +54,12 @@ kartik@github
 ------------------
        OS  : Windows x64
     Shell  : PowerShell
- Terminal  : VS Code
+ Terminal  : VS Code, Docker(Linux)
 Dev Env    : Python + Jupyter
-Languages  : Python, SQL
-Libraries  : NumPy, Pandas, Matplotlib, Seaborn
-ML Stack   : Python, NumPy, Pandas, Scikit-learn, PyTorch
-Interests  : Machine Learning, Deep Learning, Gen AI
+Languages  : Python, SQL, Javascript
+Libraries  : NumPy, Pandas, Matplotlib, Seaborn, Fast API, Express.Js, Node.Js
+ML Stack   : Python, NumPy, Pandas, Scikit-learn, PyTorch, Matplotlib, FastAPI
+Interests  : Machine Learning, Deep Learning, Gen AI, System Design, DSA
      Goal  : AI Engineer 🚀
 ```
 
